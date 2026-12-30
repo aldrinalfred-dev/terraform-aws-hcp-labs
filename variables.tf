@@ -2,13 +2,14 @@ variable "vpc_cidr" {
   description = "IPv4 CIDR block for the VPC"
   type        = string
   default     = "10.0.0.0/16"
+
   validation {
     condition = (
       can(cidrnetmask(var.vpc_cidr)) &&
-      can(regex("/(1[6-9]|2[0-8])$", var.vpc_cidr))
+      can(regex("/(1[6-9]|20)$", var.vpc_cidr))
     )
 
-    error_message = "VPC CIDR must be a valid IPv4 CIDR block with a prefix between /16 and /28."
+    error_message = "The VPC CIDR must be a valid IPv4 CIDR block with a prefix between /16 and /20."
   }
 }
 
