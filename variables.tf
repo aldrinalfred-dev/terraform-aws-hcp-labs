@@ -44,3 +44,9 @@ variable "aws_region" {
   default     = "ap-southeast-2"
   nullable    = false
 }
+
+variable "enable_nat_gateway" {
+  description = "Flag to enable or disable NAT Gateway creation"
+  type        = bool
+  default     = false
+}
