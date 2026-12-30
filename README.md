@@ -9,6 +9,7 @@ A personal project to improve my hands-on experience with Terraform and AWS infr
 - Optional NAT Gateway provisioning.
 - Centralised resource tagging.
 - Remote state management using HCP Terraform.
+- Reusable networking module.
 
 ## Terraform Concepts Implemented
 
@@ -18,6 +19,9 @@ A personal project to improve my hands-on experience with Terraform and AWS infr
 - Resource dependencies.
 - Variable validation and check blocks.
 - Dynamic CIDR allocation.
+- Reusable modules and module composition.
+- Provider inheritance.
+- State migration using `moved` blocks without recreating existing infrastructure.
 
 ## Technologies Used
 
