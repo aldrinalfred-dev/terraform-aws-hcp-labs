@@ -1,11 +1,7 @@
-resource "aws_vpc" "vpc" {
-  cidr_block = var.vpc_cidr
+module "networking" {
+  source = "./modules/networking"
 
-  enable_dns_support   = true
-  enable_dns_hostnames = true
-  instance_tenancy     = "default"
-
-  tags = {
-    Name = var.vpc_name
-  }
+  vpc_name           = var.vpc_name
+  vpc_cidr           = var.vpc_cidr
+  enable_nat_gateway = var.enable_nat_gateway
 }
