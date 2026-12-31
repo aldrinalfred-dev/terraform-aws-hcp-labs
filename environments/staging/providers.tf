@@ -12,7 +12,7 @@ terraform {
     organization = "aldrin-iac-lab"
 
     workspaces {
-      name = "AWS"
+      name = "AWS-STAGING"
     }
   }
 }

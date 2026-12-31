@@ -1,5 +1,5 @@
 module "networking" {
-  source = "./modules/networking"
+  source = "../../modules/networking"
 
   vpc_name           = var.vpc_name
   vpc_cidr           = var.vpc_cidr
