@@ -1,7 +1,6 @@
 variable "vpc_cidr" {
   description = "IPv4 CIDR block for the VPC"
   type        = string
-  default     = "10.0.0.0/16"
 
   validation {
     condition = (
@@ -14,8 +13,8 @@ variable "vpc_cidr" {
 }
 
 variable "vpc_name" {
-  type    = string
-  default = "demo-vpc"
+  description = "Name of the VPC"
+  type        = string
   validation {
     condition     = can(regex("^[a-z][a-z0-9-]{2,62}$", var.vpc_name))
     error_message = "VPC name must be 3-63 characters, start with a lowercase letter, and contain only lowercase letters, numbers and hyphens."
@@ -31,7 +30,6 @@ variable "project_name" {
 variable "environment" {
   description = "Deployment environment"
   type        = string
-  default     = "dev"
 
   validation {
     condition     = contains(["dev", "staging", "prod"], var.environment)
