@@ -67,3 +67,13 @@ output "nat_gateway_public_ips" {
   description = "Public IP addresses of the NAT Gateways"
   value       = module.networking.nat_gateway_public_ips
 }
+
+output "management_security_group_id" {
+  description = "ID of the management security group"
+  value       = module.security.management_security_group_id
+}
+
+output "internal_security_group_id" {
+  description = "ID of the internal security group"
+  value       = module.security.internal_security_group_id
+}
