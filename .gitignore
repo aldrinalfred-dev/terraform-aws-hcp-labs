@@ -10,6 +10,11 @@
 *.tfvars
 *.tfvars.json
 
+# Allow non-sensitive environment configurations
+!environments/dev/terraform.tfvars
+!environments/staging/terraform.tfvars
+!environments/prod/terraform.tfvars
+
 # Crash logs
 crash.log
 crash.*.log
